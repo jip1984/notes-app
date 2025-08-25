@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+body {
+  /* If your build supports @apply, keep this: */
+  @apply bg-purple-900;
+  /* Otherwise, use the actual Tailwind class: */
+  /* background-color: #6b21a8; */
+}
